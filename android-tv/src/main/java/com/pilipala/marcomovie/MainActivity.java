@@ -4595,6 +4595,7 @@ public final class MainActivity extends Activity {
     @Override
     protected void onStart() {
         super.onStart();
+        SupportPrompt.showOnce(this);
         activeActivity = this;
         foreground = true;
         if (playbackOutputState != null) {
