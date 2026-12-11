@@ -25,6 +25,7 @@ import 'ui/ios_liquid_glass.dart';
 import 'ui/tv/tv_living_room_shell.dart';
 import 'ui/windows_title_bar.dart';
 import 'ui/windows_appearance.dart';
+import 'ui/yuhuyan_support_prompt.dart';
 typedef MarcoAppBootstrapResult = ({StorageService storage, CmsClient client});
 
 bool _isIosAppPlatform() =>
@@ -498,7 +499,7 @@ class _MarcoMovieAppState extends State<MarcoMovieApp> {
             _rootTabNavigatorObserver,
             if (OhosRuntime.isOhos) _ohosDockObserver,
           ],
-          title: 'Marco Movie',
+          title: '尤湖沿影视',
           debugShowCheckedModeBanner: false,
           themeMode: themeMode,
           theme: ThemeData(
@@ -639,7 +640,8 @@ class _MarcoMovieAppState extends State<MarcoMovieApp> {
               },
             );
           },
-          home: ValueListenableBuilder<int>(
+          home: YuhuyanSupportPrompt(
+            child: ValueListenableBuilder<int>(
             valueListenable: OhosRuntime.uiModeRevision,
             builder: (context, _, __) {
               if (OhosRuntime.shouldUseTvUi(widget.storage.tvUiMode)) {
@@ -655,6 +657,7 @@ class _MarcoMovieAppState extends State<MarcoMovieApp> {
                 client: widget.client,
               );
             },
+            ),
           ),
         );
       },

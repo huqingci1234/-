@@ -10764,6 +10764,7 @@ public final class LiteActivity extends Activity {
     @Override
     protected void onStart() {
         super.onStart();
+        SupportPrompt.showOnce(this);
         LiteCspEngine.attachActivity(this);
         exitPushSubmitted = false;
         syncCastServer();

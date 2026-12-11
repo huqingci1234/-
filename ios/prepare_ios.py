@@ -6227,7 +6227,7 @@ def generate_info_plist(min_ios: str = DEFAULT_MIN_IOS, runner_dir: Path = RUNNE
     info = {
         "CFBundleDevelopmentRegion": "zh_CN",
         "CFBundleAllowMixedLocalizations": True,
-        "CFBundleDisplayName": "Marco Movie",
+        "CFBundleDisplayName": "尤湖沿影视",
         "CFBundleExecutable": "MarcoMovieIOS",
         "CFBundleIdentifier": BUNDLE_IDENTIFIER,
         "CFBundleInfoDictionaryVersion": "6.0",

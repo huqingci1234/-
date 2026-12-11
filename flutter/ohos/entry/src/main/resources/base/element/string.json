@@ -2,15 +2,15 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "Marco Movie HarmonyOS NEXT Player"
+      "value": "尤湖沿影视 HarmonyOS NEXT Player"
     },
     {
       "name": "EntryAbility_desc",
-      "value": "Marco Movie main player ability"
+      "value": "尤湖沿影视主播放器"
     },
     {
       "name": "EntryAbility_label",
-      "value": "Marco Movie"
+      "value": "尤湖沿影视"
     }
   ]
 }
