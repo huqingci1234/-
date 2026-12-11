@@ -87,7 +87,7 @@ class MainFlutterWindow: NSWindow {
     self.contentViewController = hostingController
 
     self.isRestorable = false
-    self.title = "Marco Movie"
+    self.title = "尤湖沿影视"
     self.toolbar = nil
     self.titleVisibility = .hidden
     self.titlebarAppearsTransparent = true
@@ -2541,7 +2541,7 @@ def main() -> None:
                     "</dict>",
                     "  <key>com.apple.security.network.client</key>\n  <true/>\n</dict>",
                 )
-            # Offline downloads are saved to ~/Downloads/Marco Movie
+            # Offline downloads are saved to ~/Downloads/尤湖沿影视
             if "com.apple.security.files.downloads.read-write" not in text:
                 text = text.replace(
                     "</dict>",
@@ -2580,7 +2580,7 @@ def main() -> None:
         info_plist = macos_runner / "Info.plist"
         if info_plist.exists():
             text = info_plist.read_text(encoding="utf-8")
-            text = text.replace("<string>marco_movie</string>", "<string>Marco Movie</string>")
+            text = text.replace("<string>marco_movie</string>", "<string>尤湖沿影视</string>")
             if "NSLocalNetworkUsageDescription" not in text:
                 text = text.replace("</dict>\n</plist>",
                     "  <key>NSLocalNetworkUsageDescription</key>\n"
@@ -2684,7 +2684,7 @@ def main() -> None:
         if ios_plist.exists():
             info = plistlib.loads(ios_plist.read_bytes())
             info.update({
-                'CFBundleDisplayName': 'Marco Movie',
+                'CFBundleDisplayName': '尤湖沿影视',
                 'CFBundleAllowMixedLocalizations': True,
                 'UIStatusBarStyle': 'UIStatusBarStyleDefault',
                 'UIViewControllerBasedStatusBarAppearance': True,
@@ -3047,7 +3047,7 @@ def main() -> None:
     win_main = win_runner / "main.cpp"
     if win_main.exists():
         text = win_main.read_text(encoding="utf-8")
-        text = text.replace('L"marco_movie"', 'L"Marco Movie"')
+        text = text.replace('L"marco_movie"', 'L"尤湖沿影视"')
         if "SetCurrentDirectoryW" not in text and "wWinMain(" in text:
             init_hook = (
                 "  wchar_t exe_path[MAX_PATH];\n"
@@ -3165,7 +3165,7 @@ def main() -> None:
                 "      [this](const flutter::MethodCall<flutter::EncodableValue>& call,\n"
                 "             std::unique_ptr<flutter::MethodResult<flutter::EncodableValue>> result) {\n"
                 "        if (call.method_name() == \"hideToTray\") {\n"
-                "          std::wstring tip = L\"Marco Movie\";\n"
+                "          std::wstring tip = L\"尤湖沿影视\";\n"
                 "          if (const auto* map = std::get_if<flutter::EncodableMap>(call.arguments())) {\n"
                 "            auto it = map->find(flutter::EncodableValue(\"tooltip\"));\n"
                 "            if (it != map->end()) {\n"
@@ -3244,7 +3244,7 @@ def main() -> None:
                 + "  }\n"
                 + "  if (tray_icon_added_) {\n"
                 + "    wcsncpy_s(tray_data_.szTip,\n"
-                + "              tooltip.empty() ? L\"Marco Movie\" : tooltip.c_str(), _TRUNCATE);\n"
+                + "              tooltip.empty() ? L\"尤湖沿影视\" : tooltip.c_str(), _TRUNCATE);\n"
                 + "    ::Shell_NotifyIconW(NIM_MODIFY, &tray_data_);\n"
                 + "    return true;\n"
                 + "  }\n"
@@ -3260,7 +3260,7 @@ def main() -> None:
                 + "    tray_data_.hIcon = ::LoadIconW(nullptr, IDI_APPLICATION);\n"
                 + "  }\n"
                 + "  wcsncpy_s(tray_data_.szTip,\n"
-                + "            tooltip.empty() ? L\"Marco Movie\" : tooltip.c_str(), _TRUNCATE);\n"
+                + "            tooltip.empty() ? L\"尤湖沿影视\" : tooltip.c_str(), _TRUNCATE);\n"
                 + "  tray_icon_added_ = (::Shell_NotifyIconW(NIM_ADD, &tray_data_) == TRUE);\n"
                 + "  return tray_icon_added_;\n"
                 + "}\n\n"
@@ -3290,10 +3290,10 @@ def main() -> None:
                 + "    return;\n"
                 + "  }\n"
                 + "  ::AppendMenuW(menu, MF_STRING, kTrayMenuRestoreId,\n"
-                + "                L\"\\u663e\\u793a Marco Movie\");\n"
+                + "                L\"\\u663e\\u793a 尤湖沿影视\");\n"
                 + "  ::AppendMenuW(menu, MF_SEPARATOR, 0, nullptr);\n"
                 + "  ::AppendMenuW(menu, MF_STRING, kTrayMenuQuitId,\n"
-                + "                L\"\\u9000\\u51fa Marco Movie\");\n"
+                + "                L\"\\u9000\\u51fa 尤湖沿影视\");\n"
                 + "  ::SetMenuDefaultItem(menu, kTrayMenuRestoreId, FALSE);\n"
                 + "  POINT pt{};\n"
                 + "  ::GetCursorPos(&pt);\n"

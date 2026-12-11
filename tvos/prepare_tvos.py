@@ -578,7 +578,7 @@ def generate_info_plist() -> Path:
     RUNNER_DIR.mkdir(parents=True, exist_ok=True)
     info = {
         "CFBundleDevelopmentRegion": "zh_CN",
-        "CFBundleDisplayName": "Marco Movie",
+        "CFBundleDisplayName": "尤湖沿影视",
         "CFBundleExecutable": "MarcoMovieTV",
         "CFBundleIdentifier": BUNDLE_IDENTIFIER,
         "CFBundleInfoDictionaryVersion": "6.0",

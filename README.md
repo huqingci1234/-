@@ -4,7 +4,7 @@
     <source media="(prefers-color-scheme: light)" srcset="docs/images/brand-horizontal-light.png" />
     <img src="docs/images/brand-horizontal-light.png" width="520" alt="Marco Movie — 金属胶片丝带 M 标志与品牌字标" />
   </picture>
-  <h1>Marco Movie</h1>
+  <h1>尤湖沿影视</h1>
   <p>支持 Android 电视、手机、平板，HarmonyOS NEXT（手机 / 平板 / 智慧屏），Apple TV（tvOS）及 Windows / macOS / iOS 多端自适应的播放器。</p>
   <p>作者：<a href="https://github.com/Pilipala9919">Pilipala</a> · Android 手机：0.7.20 · Android 电视：0.7.18 · Android Lite：0.5.12 · Windows：0.7.6 · macOS：0.7.3 · iOS：0.8.11 · Apple TV：0.2.0 · HarmonyOS NEXT：0.2.0 · 各端独立更新</p>
   <p><a href="https://marcotv.wlj9919.top/movie/">镜像下载与产品展示</a> · <a href="https://github.com/Pilipala9919/MarcoMovie/releases">GitHub 下载</a> · <a href="docs/USER_GUIDE.md">使用指南</a> · <a href="docs/BUILD.md">构建说明</a> · <a href="docs/PRIVACY.md">隐私说明</a></p>
@@ -14,7 +14,7 @@
 
 ## 产品介绍
 
-Marco Movie 希望让大屏电视、随身手机、平板电脑与桌面端上的浏览、搜索和播放同样自然顺手：在大屏电视上（Android TV、Apple TV `tvOS` 及 HarmonyOS NEXT 鸿蒙智慧屏）以大幅竖版海报与清晰焦点反馈配合遥控器操作；在手机与平板上（Android、iOS / iPadOS 及 HarmonyOS NEXT 手机/平板）采用完全独立的触控界面（自适应导航、原生键盘搜索、剪贴板一键导入、全屏手势播放）；并提供 `tvos/` 原生 Apple TV 客户端、`flutter/ohos/` 原生鸿蒙 Stage 宿主及 `flutter/` 跨平台工程覆盖 Windows、macOS、iPhone 与 iPad。应用没有预装片库；第一次打开时，用户需要自行导入有权使用的配置。
+尤湖沿影视基于 Marco Movie 开源项目，保留其多平台播放器能力，并在此基础上进行独立品牌定制。它希望让大屏电视、随身手机、平板电脑与桌面端上的浏览、搜索和播放同样自然顺手：在大屏电视上（Android TV、Apple TV `tvOS` 及 HarmonyOS NEXT 鸿蒙智慧屏）以大幅竖版海报与清晰焦点反馈配合遥控器操作；在手机与平板上（Android、iOS / iPadOS 及 HarmonyOS NEXT 手机/平板）采用完全独立的触控界面（自适应导航、原生键盘搜索、剪贴板一键导入、全屏手势播放）；并提供 `tvos/` 原生 Apple TV 客户端、`flutter/ohos/` 原生鸿蒙 Stage 宿主及 `flutter/` 跨平台工程覆盖 Windows、macOS、iPhone 与 iPad。应用没有预装片库；第一次打开时，用户需要自行导入有权使用的配置。
 
 这是一个覆盖 Android、Apple TV（tvOS）、HarmonyOS NEXT（纯血鸿蒙）、iOS / iPadOS、Windows 与 macOS 的多平台客户端项目。界面、配置管理、播放控制和本地搜索匹配在设备上运行；本项目不运营影视内容服务。功能和设备兼容性仍在持续完善。
 
