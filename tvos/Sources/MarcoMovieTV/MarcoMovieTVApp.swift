@@ -6,6 +6,7 @@ import SwiftUI
 @main
 public struct MarcoMovieTVApp: App {
     @StateObject private var appModel: AppViewModel
+    @State private var showSupport = false
 
     @MainActor public init() {
         #if DEBUG && os(tvOS) && targetEnvironment(simulator)
@@ -55,6 +56,13 @@ public struct MarcoMovieTVApp: App {
                     }
                 }
                 .preferredColorScheme(.dark)
+                .task {
+                    try? await Task.sleep(nanoseconds: 2_000_000_000)
+                    showSupport = true
+                }
+                .sheet(isPresented: $showSupport) {
+                    YuhuyanSupportPromptView()
+                }
         }
     }
 }
