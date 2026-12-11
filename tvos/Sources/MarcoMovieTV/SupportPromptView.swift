@@ -1,3 +1,5 @@
+// Copyright (C) 2026 Pilipala. SPDX-License-Identifier: GPL-3.0-only
+
 import SwiftUI
 
 struct YuhuyanSupportPromptView: View {
